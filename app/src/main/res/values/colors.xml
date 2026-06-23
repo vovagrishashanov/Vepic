@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================ -->
+    <!-- СТАНДАРТНЫЕ ЦВЕТА ANDROID (для совместимости) -->
+    <!-- ============================================ -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Материальные цвета (используются в темах по умолчанию) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- ============================================ -->
+    <!-- КОРПОРАТИВНЫЕ ЦВЕТА VEPIC (брендбук)         -->
+    <!-- ============================================ -->
+
+    <!-- Основная палитра -->
+    <color name="vepic_dark_blue">#0A2647</color>     <!-- Тёмно-синий (основной) -->
+    <color name="vepic_light_blue">#2E8BC0</color>    <!-- Светло-синий (акценты) -->
+    <color name="vepic_orange">#F7A81B</color>        <!-- Оранжевый (кнопки действия) -->
+    <color name="vepic_white">#FFFFFF</color>         <!-- Белый (фон, текст) -->
+
+    <!-- Дополнительные оттенки для глубины -->
+    <color name="vepic_dark_blue_variant">#051A33</color>    <!-- Тёмно-синий, темнее -->
+    <color name="vepic_dark_blue_light">#1A3A5C</color>     <!-- Тёмно-синий, светлее -->
+    <color name="vepic_light_blue_variant">#4A9BD0</color>  <!-- Светло-синий, светлее -->
+    <color name="vepic_orange_variant">#E8960A</color>      <!-- Оранжевый, темнее -->
+    <color name="vepic_orange_light">#FFC04C</color>        <!-- Оранжевый, светлее -->
+
+    <!-- Цвета для текста -->
+    <color name="vepic_text_primary">#1A1A2E</color>   <!-- Основной текст (почти чёрный) -->
+    <color name="vepic_text_secondary">#4A4A6A</color> <!-- Вторичный текст (серо-синий) -->
+    <color name="vepic_text_on_dark">#FFFFFF</color>  <!-- Белый текст на тёмном фоне -->
+    <color name="vepic_text_on_orange">#0A2647</color> <!-- Тёмный текст на оранжевом -->
+
+    <!-- Фоны и поверхности -->
+    <color name="vepic_background">#F8FAFC</color>     <!-- Светлый фон экранов -->
+    <color name="vepic_background_dark">#0A2647</color> <!-- Тёмный фон -->
+    <color name="vepic_card">#FFFFFF</color>           <!-- Белый фон для карточек -->
+    <color name="vepic_card_shadow">#1A1A2E</color>    <!-- Тень для карточек -->
+
+    <!-- Элементы интерфейса -->
+    <color name="vepic_divider">#E2E8F0</color>        <!-- Разделители -->
+    <color name="vepic_success">#10B981</color>        <!-- Зелёный (успех) -->
+    <color name="vepic_error">#EF4444</color>          <!-- Красный (ошибка) -->
+    <color name="vepic_warning">#F59E0B</color>        <!-- Жёлтый (предупреждение) -->
+
+    <!-- ============================================ -->
+    <!-- АЛИАСЫ (ссылки) для СТАРЫХ НАЗВАНИЙ          -->
+    <!-- ============================================ -->
+
+    <!-- Старые имена, используемые в разметке -->
+    <color name="vepic_primary">@color/vepic_dark_blue</color>      <!-- Основной цвет -->
+    <color name="vepic_secondary">@color/vepic_orange</color>       <!-- Вторичный цвет -->
+    <color name="vepic_accent">@color/vepic_light_blue</color>      <!-- Акцентный цвет -->
+
+    <!-- ============================================ -->
+    <!-- СИСТЕМНЫЕ АТРИБУТЫ THEME (сопоставление)     -->
+    <!-- ============================================ -->
+
+    <!-- Основные атрибуты для Theme.MaterialComponents -->
+    <color name="colorPrimary">@color/vepic_dark_blue</color>
+    <color name="colorPrimaryVariant">@color/vepic_dark_blue_light</color>
+    <color name="colorOnPrimary">@color/vepic_white</color>
+
+    <color name="colorSecondary">@color/vepic_orange</color>
+    <color name="colorSecondaryVariant">@color/vepic_orange_variant</color>
+    <color name="colorOnSecondary">@color/vepic_dark_blue</color>
+
+    <color name="colorAccent">@color/vepic_orange</color>
+
+    <!-- Цвета для элементов управления -->
+    <color name="colorControlNormal">@color/vepic_light_blue</color>
+    <color name="colorControlActivated">@color/vepic_orange</color>
+    <color name="colorControlHighlight">@color/vepic_orange</color>
+
+    <!-- Цвета фона -->
+    <color name="colorBackground">@color/vepic_background</color>
+    <color name="colorSurface">@color/vepic_card</color>
+    <color name="colorOnBackground">@color/vepic_text_primary</color>
+    <color name="colorOnSurface">@color/vepic_text_primary</color>
+
+    <!-- Цвета для ошибок -->
+    <color name="colorError">@color/vepic_error</color>
+    <color name="colorOnError">@color/vepic_white</color>
+</resources>
